@@ -1,4 +1,4 @@
-package com.duync.smart_wms_service.common.aop;
+package com.duync.smart_wms_service.common.aop.idempotency;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
