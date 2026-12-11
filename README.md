@@ -30,7 +30,7 @@ Backend service for a **Warehouse & Order Management System (Mini WMS & OMS)** b
 | Module | Responsibility |
 | :--- | :--- |
 | `common` | Shared `BaseEntity` (JPA Auditing), `ApiResponse`, `GlobalExceptionHandler`, `ExcelEngine`, `SecurityUtils` |
-| `identity` | Authentication (JWT/Refresh Token), Users, Roles, Permissions, Warehouse Data Scope |
+| `admin` | Authentication (JWT/Refresh Token), Users, Roles, Permissions, Warehouse Data Scope |
 | `catalog` | Categories, Products, SKUs, Pricing & Minimum Stock Thresholds |
 | `inventory` | Warehouses, Inventory Balances (Optimistic Locking), Stock Documents (Import/Export/Transfer), Stock Ledger, Stocktake |
 | `order` | Order Lifecycle (State Machine), Stock Reservation/Deduction, Status Audit History |
@@ -42,7 +42,7 @@ Backend service for a **Warehouse & Order Management System (Mini WMS & OMS)** b
 
 - [x] Project initialization & repository setup
 - [ ] Common core (`BaseEntity`, `ApiResponse`, `GlobalExceptionHandler`, `ExcelEngine`)
-- [ ] `identity` module (JWT Auth, RBAC Permission Matrix, Caffeine Cache)
+- [ ] `admin` module (JWT Auth, RBAC Permission Matrix, Caffeine Cache)
 - [ ] `catalog` module (Category, Product, SKU + Excel Import/Export)
 - [ ] `inventory` module (Warehouse, Stock Balance with Optimistic Lock, Stock Documents)
 - [ ] `order` module (Order State Machine + Stock Reservation)
