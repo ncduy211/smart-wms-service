@@ -20,7 +20,6 @@ public final class AdminValidationMessage {
     public static final String FULL_NAME_REQUIRED = "Họ và tên không được để trống";
     public static final String FULL_NAME_MAX = "Họ và tên tối đa {max} ký tự";
     public static final String PHONE_INVALID = "Số điện thoại không đúng định dạng";
-    public static final String AVATAR_URL_MAX = "Đường dẫn ảnh đại diện tối đa {max} ký tự";
     public static final String PASSWORD_REQUIRED = "Mật khẩu không được để trống";
     public static final String PASSWORD_SIZE = "Mật khẩu phải từ {min} đến {max} ký tự";
     public static final String STATUS_REQUIRED = "Trạng thái tài khoản không được để trống";
@@ -52,6 +51,5 @@ public final class AdminValidationMessage {
     public static final String PERMISSION_CODE_INVALID = "Mã quyền phải có dạng module:resource:action (chữ thường, số và gạch dưới)";
     public static final String PERMISSION_NAME_REQUIRED = "Tên quyền không được để trống";
     public static final String PERMISSION_NAME_MAX = "Tên quyền tối đa {max} ký tự";
-    public static final String PERMISSION_MODULE_MAX = "Tên phân hệ tối đa {max} ký tự";
     public static final String PERMISSION_DESC_MAX = "Mô tả quyền tối đa {max} ký tự";
 }

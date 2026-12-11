@@ -46,7 +46,6 @@ public final class AdminConst {
     public static final int FULL_NAME_MAX = 150;
     public static final int GENDER_MAX = 10;
     public static final int PHONE_MAX = 20;
-    public static final int AVATAR_URL_MAX = 500;
     public static final int PASSWORD_MIN = 6;
     public static final int PASSWORD_MAX = 100;
 
@@ -65,7 +64,6 @@ public final class AdminConst {
     // Giới hạn độ dài khớp schema bảng permissions
     public static final int PERMISSION_CODE_MAX = 100;
     public static final int PERMISSION_NAME_MAX = 200;
-    public static final int PERMISSION_MODULE_MAX = 50;
     public static final int PERMISSION_DESC_MAX = 255;
 
     // Tên field trả về trong fieldErrors khi lỗi 400/409
