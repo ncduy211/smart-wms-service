@@ -17,8 +17,7 @@ public final class AdminConst {
     public static final String ROLE_WH_STAFF = "WH_STAFF";
     public static final String ROLE_SALE = "SALE";
 
-    // Ngưỡng cập nhật last_login_at khi gọi /auth/me và sắp xếp menu tiếng Việt
-    public static final long LAST_LOGIN_UPDATE_INTERVAL_MINUTES = 5L;
+    // Thứ tự mặc định và locale sắp xếp menu tiếng Việt
     public static final int DEFAULT_SORT_ORDER = 0;
     public static final Locale VI_LOCALE = Locale.of("vi", "VN");
 

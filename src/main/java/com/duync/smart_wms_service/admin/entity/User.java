@@ -1,7 +1,6 @@
 package com.duync.smart_wms_service.admin.entity;
 
 import java.time.LocalDate;
-import java.time.LocalDateTime;
 
 import com.duync.smart_wms_service.admin.constant.enums.Gender;
 import com.duync.smart_wms_service.admin.constant.enums.UserStatus;
@@ -63,7 +62,4 @@ public class User extends BaseEntity {
     @Column(name = "all_warehouses", nullable = false)
     @Builder.Default
     Boolean allWarehouses = false;
-
-    @Column(name = "last_login_at")
-    LocalDateTime lastLoginAt;
 }
