@@ -1,4 +1,4 @@
-package com.duync.smart_wms_service.admin.service.contract;
+package com.duync.smart_wms_service.admin.service.contract.dto;
 
 import lombok.AccessLevel;
 import lombok.AllArgsConstructor;
