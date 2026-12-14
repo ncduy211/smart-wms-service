@@ -21,7 +21,6 @@ public final class AdminMessage {
     public static final String USER_NO_KEYCLOAK_LINK = "Nhân viên chưa được liên kết tài khoản Keycloak";
     public static final String ROLE_INACTIVE_OR_NOT_FOUND = "Một hoặc nhiều vai trò không tồn tại hoặc đang ngừng hoạt động";
     public static final String WAREHOUSE_ID_DUPLICATE = "Danh sách kho được gán không được trùng lặp";
-    public static final String WAREHOUSE_DEFAULT_MULTIPLE = "Chỉ được chọn tối đa một kho mặc định";
     public static final String WAREHOUSE_NOT_FOUND = "Kho không tồn tại hoặc đã ngừng hoạt động";
 
     // Vai trò (roles)

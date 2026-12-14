@@ -31,8 +31,4 @@ public class UserWarehouse extends BaseEntity {
 
     @Column(name = "warehouse_id", nullable = false)
     Long warehouseId;
-
-    @Column(name = "is_default", nullable = false)
-    @Builder.Default
-    Boolean isDefault = false;
 }
