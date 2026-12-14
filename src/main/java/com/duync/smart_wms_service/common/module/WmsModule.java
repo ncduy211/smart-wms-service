@@ -10,7 +10,7 @@ import lombok.experimental.FieldDefaults;
 @FieldDefaults(level = AccessLevel.PRIVATE, makeFinal = true)
 public enum WmsModule {
 
-    IDENTITY("IDENTITY", "identity"),
+    ADMIN("ADMIN", "admin"),
     CATALOG("CATALOG", "catalog"),
     INVENTORY("INVENTORY", "inventory"),
     ORDER("ORDER", "order");
